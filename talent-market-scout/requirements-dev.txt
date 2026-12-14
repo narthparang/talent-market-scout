@@ -1,0 +1,6 @@
+-r requirements.txt
+
+# the package itself, so `streamlit run app/streamlit_app.py` can import `scout`
+-e .
+pytest>=8
+streamlit>=1.38

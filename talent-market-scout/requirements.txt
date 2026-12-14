@@ -1,0 +1,14 @@
+# Runtime
+langgraph>=1.0
+langchain>=1.0
+langchain-core>=1.0
+pydantic>=2.6
+python-dotenv>=1.0
+requests>=2.31
+
+# Pick the provider package for the model you use (any one is enough):
+langchain-openai>=0.3        # SCOUT_MODEL=openai:gpt-4.1-mini
+# langchain-anthropic        # SCOUT_MODEL=anthropic:claude-sonnet-4-5
+# langchain-google-genai     # SCOUT_MODEL=google_genai:gemini-2.5-flash
+
+# Tested with: langgraph 1.2.25, langchain 1.4.10, langchain-core 1.7.7, pydantic 2.14.4

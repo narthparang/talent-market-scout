@@ -1,0 +1,50 @@
+{
+  "asked": [
+    {
+      "question_id": "q1",
+      "question": "Which kind of Engineer should I search for?",
+      "answer": "software engineer"
+    },
+    {
+      "question_id": "q2",
+      "question": "Should I search all of Texas, or a specific city?",
+      "answer": "all of Texas is fine, remote works too"
+    }
+  ],
+  "pauses": [
+    {
+      "type": "clarification",
+      "questions": [
+        {
+          "id": "q1",
+          "text": "Which kind of Engineer should I search for?",
+          "field": "role",
+          "options": [
+            "Software",
+            "Data",
+            "Mechanical",
+            "Other (tell me which)"
+          ]
+        },
+        {
+          "id": "q2",
+          "text": "Should I search all of Texas, or a specific city?",
+          "field": "location",
+          "options": [
+            "The whole region",
+            "A specific city (tell me which)"
+          ]
+        }
+      ],
+      "request": {
+        "role": "Engineer",
+        "location": "Texas",
+        "seniority": null,
+        "work_mode": "any",
+        "currency": "USD",
+        "must_have": [],
+        "raw": "Engineer, Texas"
+      }
+    }
+  ]
+}

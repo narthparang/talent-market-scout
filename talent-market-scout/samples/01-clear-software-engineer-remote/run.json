@@ -1,0 +1,25 @@
+{
+  "thread_id": "sample-01-clear",
+  "request": "Software Engineer, Remote",
+  "status": "done",
+  "pauses": [],
+  "answers": [],
+  "warnings": [
+    "25 posting(s) were fetched but did not match the request closely enough to analyse"
+  ],
+  "postings_fetched": 47,
+  "postings_analysed": 22,
+  "queries": [
+    {
+      "provider": "fixture",
+      "what": "Software Engineer",
+      "where": "",
+      "page": 1,
+      "results": 47,
+      "ok": true,
+      "error": null,
+      "elapsed_ms": 2,
+      "attempt": 0
+    }
+  ]
+}

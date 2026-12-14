@@ -1,0 +1,20 @@
+[
+  {
+    "sample": "01-clear-software-engineer-remote",
+    "request": "Software Engineer, Remote",
+    "pauses": [],
+    "postings_analysed": 22,
+    "outlook": "Competitive",
+    "mode": "offline"
+  },
+  {
+    "sample": "02-ambiguous-engineer-texas",
+    "request": "Engineer, Texas",
+    "pauses": [
+      "clarification"
+    ],
+    "postings_analysed": 15,
+    "outlook": "Competitive",
+    "mode": "offline"
+  }
+]

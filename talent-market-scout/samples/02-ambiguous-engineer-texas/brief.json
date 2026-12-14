@@ -1,0 +1,278 @@
+{
+  "role": "Software Engineer",
+  "location": "Texas",
+  "currency": "USD",
+  "generated_at": "2026-12-13T06:23:16.614861Z",
+  "summary": "15 relevant Software Engineer postings from 15 employers were analysed for Texas, posted between 2026-12-09 and 2026-12-12. Median advertised pay is USD 169,000 across the 10 postings that state it (67% of the set). The most requested skills are APIs (4), Observability (3), Distributed Systems (2), Azure (2), TypeScript (2).",
+  "insights": [
+    {
+      "text": "15 relevant postings from 15 employers, 15 of them posted in the last 14 days.",
+      "confidence": "Medium",
+      "support": 15,
+      "basis": "postings analysed = 15"
+    },
+    {
+      "text": "Median advertised pay is USD 169,000, with the middle 50% between USD 155,878 and USD 236,250.",
+      "confidence": "Medium",
+      "support": 10,
+      "basis": "pay stated in 10 of 15 postings"
+    },
+    {
+      "text": "67% of postings (10 of 15) state pay; the rest leave it blank or say 'competitive'.",
+      "confidence": "Medium",
+      "support": 10,
+      "basis": "pay disclosure coverage = 67%"
+    },
+    {
+      "text": "Most requested skills: APIs (4), Observability (3), Distributed Systems (2), Azure (2), TypeScript (2).",
+      "confidence": "Low",
+      "support": 4,
+      "basis": "APIs appears in 4 of 15 postings"
+    },
+    {
+      "text": "15 employers are hiring, none of them for more than one of these postings: demand is broad rather than concentrated.",
+      "confidence": "Medium",
+      "support": 15,
+      "basis": "distinct employers = 15"
+    },
+    {
+      "text": "12 of 15 postings (80%) are senior or lead level.",
+      "confidence": "Medium",
+      "support": 12,
+      "basis": "seniority tagged from titles in 12 of 15 postings"
+    }
+  ],
+  "recommendation": {
+    "suggested_title": "Software Engineer",
+    "salary_band": "USD 155,878 - USD 236,250",
+    "lead_skills": [
+      "APIs",
+      "Observability",
+      "Distributed Systems",
+      "Azure",
+      "TypeScript"
+    ],
+    "rationale": "Band is the middle 50% of the 10 postings that state pay; the lead skills are the five most requested in the set."
+  },
+  "outlook": "Competitive",
+  "outlook_reason": "15 postings from 15 employers competing for the same profile around USD 155,878-236,250",
+  "confidence_rules": {
+    "High": "25+ postings and 50%+ of the analysed set support it",
+    "Medium": "10+ postings and 20%+ of the analysed set support it",
+    "Low": "anything thinner: directional only, say so when sharing"
+  },
+  "stats": {
+    "postings_analysed": 15,
+    "distinct_employers": 15,
+    "top_employers": [
+      {
+        "name": "Paxos",
+        "count": 1
+      },
+      {
+        "name": "AECOM",
+        "count": 1
+      },
+      {
+        "name": "BETSOL",
+        "count": 1
+      },
+      {
+        "name": "Climavision",
+        "count": 1
+      },
+      {
+        "name": "Lucidworks",
+        "count": 1
+      },
+      {
+        "name": "Coder Technologies Inc.",
+        "count": 1
+      },
+      {
+        "name": "The Nielsen Company",
+        "count": 1
+      },
+      {
+        "name": "6sense",
+        "count": 1
+      }
+    ],
+    "salary": {
+      "currency": "USD",
+      "n_disclosed": 10,
+      "n_eligible": 15,
+      "share_disclosed": 0.667,
+      "median": 169000.0,
+      "p25": 155877.5,
+      "p75": 236250.0,
+      "low": 140000.0,
+      "high": 574300.0,
+      "converted_currencies": [],
+      "hourly_postings": 0
+    },
+    "top_skills": [
+      {
+        "name": "APIs",
+        "count": 4,
+        "share": 0.267,
+        "variants": [
+          "api",
+          "api design",
+          "apis"
+        ]
+      },
+      {
+        "name": "Observability",
+        "count": 3,
+        "share": 0.2,
+        "variants": [
+          "grafana",
+          "observability"
+        ]
+      },
+      {
+        "name": "Distributed Systems",
+        "count": 2,
+        "share": 0.133,
+        "variants": [
+          "distributed system",
+          "distributed systems"
+        ]
+      },
+      {
+        "name": "Azure",
+        "count": 2,
+        "share": 0.133,
+        "variants": [
+          "azure"
+        ]
+      },
+      {
+        "name": "TypeScript",
+        "count": 2,
+        "share": 0.133,
+        "variants": [
+          "typescript"
+        ]
+      },
+      {
+        "name": "CI/CD",
+        "count": 2,
+        "share": 0.133,
+        "variants": [
+          "ci/cd"
+        ]
+      },
+      {
+        "name": "Linux",
+        "count": 2,
+        "share": 0.133,
+        "variants": [
+          "linux"
+        ]
+      },
+      {
+        "name": "AWS",
+        "count": 2,
+        "share": 0.133,
+        "variants": [
+          "aws"
+        ]
+      },
+      {
+        "name": "PostgreSQL",
+        "count": 2,
+        "share": 0.133,
+        "variants": [
+          "postgres",
+          "postgresql"
+        ]
+      },
+      {
+        "name": "C#",
+        "count": 1,
+        "share": 0.067,
+        "variants": [
+          ".net",
+          "c#"
+        ]
+      },
+      {
+        "name": "Deep Learning",
+        "count": 1,
+        "share": 0.067,
+        "variants": [
+          "deep learning"
+        ]
+      },
+      {
+        "name": "Machine Learning",
+        "count": 1,
+        "share": 0.067,
+        "variants": [
+          "machine learning"
+        ]
+      }
+    ],
+    "seniority_mix": {
+      "lead": 4,
+      "senior": 8,
+      "unspecified": 3
+    },
+    "remote_share": 1.0,
+    "date_min": "2026-12-09",
+    "date_max": "2026-12-12",
+    "postings_last_14_days": 15,
+    "median_age_days": 3.0
+  },
+  "run_notes": {
+    "mode": "offline",
+    "provider": "fixture",
+    "thread_id": "sample-02-ambiguous",
+    "started_at": "2026-12-13T06:23:16.425205Z",
+    "finished_at": "2026-12-13T06:23:16.616582Z",
+    "questions_asked": [
+      {
+        "question_id": "q1",
+        "question": "Which kind of Engineer should I search for?",
+        "answer": "software engineer"
+      },
+      {
+        "question_id": "q2",
+        "question": "Should I search all of Texas, or a specific city?",
+        "answer": "all of Texas is fine, remote works too"
+      }
+    ],
+    "postings_fetched": 32,
+    "postings_analysed": 15,
+    "duplicates_removed": 0,
+    "search_attempts": 1,
+    "broadens": 0,
+    "queries": [
+      {
+        "provider": "fixture",
+        "what": "Software Engineer",
+        "where": "Texas",
+        "page": 1,
+        "results": 32,
+        "ok": true,
+        "error": null,
+        "elapsed_ms": 10,
+        "attempt": 0
+      }
+    ],
+    "assumptions": [],
+    "warnings": [
+      "15 of 15 postings are remote roles open to the country, not roles based in Texas; treat the location as an eligibility filter rather than a local market",
+      "17 posting(s) were fetched but did not match the request closely enough to analyse"
+    ],
+    "currency": "USD",
+    "fx_note": null,
+    "llm_calls": 5,
+    "llm_fallbacks": 0
+  },
+  "data_sources": [
+    "Remote OK snapshot captured 2026-12-13T06:21:10Z (https://remoteok.com/api)"
+  ]
+}

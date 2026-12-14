@@ -1,0 +1,35 @@
+{
+  "thread_id": "sample-02-ambiguous",
+  "request": "Engineer, Texas",
+  "status": "done",
+  "pauses": [
+    "clarification"
+  ],
+  "answers": [
+    {
+      "answers": {
+        "q1": "software engineer",
+        "q2": "all of Texas is fine, remote works too"
+      }
+    }
+  ],
+  "warnings": [
+    "15 of 15 postings are remote roles open to the country, not roles based in Texas; treat the location as an eligibility filter rather than a local market",
+    "17 posting(s) were fetched but did not match the request closely enough to analyse"
+  ],
+  "postings_fetched": 32,
+  "postings_analysed": 15,
+  "queries": [
+    {
+      "provider": "fixture",
+      "what": "Software Engineer",
+      "where": "Texas",
+      "page": 1,
+      "results": 32,
+      "ok": true,
+      "error": null,
+      "elapsed_ms": 10,
+      "attempt": 0
+    }
+  ]
+}
